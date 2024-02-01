@@ -1,5 +1,3 @@
-Welcome to the ABDM-wrapper wiki!
-
 This project is created to solve the challenges and issues faced by integrators to bring their systems into ABDM ecosystem.
 Wrapper tries to abstract complex workflows and algorithms exposing clean and simple interfaces for integrators.
 
