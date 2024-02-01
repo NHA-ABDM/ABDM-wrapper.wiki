@@ -54,3 +54,5 @@ curl --location --request PATCH 'https://dev.abdm.gov.in/devservice/v1/bridges' 
 docker-compose up
 ```
 
+## Sample HIP
+Click [here](Sample HIP) for more details on this.
