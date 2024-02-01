@@ -55,4 +55,4 @@ docker-compose up
 ```
 
 ## Sample HIP
-Click [here](Sample HIP) for more details on this.
+Click [[Sample HIP]] for more details on this.
