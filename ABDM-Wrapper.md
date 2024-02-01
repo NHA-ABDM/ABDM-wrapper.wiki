@@ -58,3 +58,4 @@ Click [here](https://github.com/NHA-ABDM/ABDM-wrapper/wiki/Sample-HIP) for more 
 ## Test Discovery and User-Initiated Linking
 Click [here](https://github.com/NHA-ABDM/ABDM-wrapper/wiki/Test-Discovery-and-User-Initiated-Linking) to get more details on this.
 
+## [Developer Guide](https://github.com/NHA-ABDM/ABDM-wrapper/wiki/Developer-guide)
