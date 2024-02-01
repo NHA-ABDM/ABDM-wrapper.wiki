@@ -55,5 +55,5 @@ docker-compose up
 ```
 
 ## Sample HIP
-Click [[Sample HIP]] for more details on this.
+Click [here](https://github.com/NHA-ABDM/ABDM-wrapper/wiki/Sample-HIP) for more details on this.
 
