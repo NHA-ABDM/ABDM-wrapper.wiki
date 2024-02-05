@@ -1,5 +1,23 @@
 This is a sample SpringBoot application which demonstrates how to invoke wrapper apis and which api to expose which wrapper can invoke.
 
+### You can register your HIP by running the following command:
+```
+curl --location --request PUT 'https://dev.abdm.gov.in/devservice/v1/bridges/addUpdateServices' \
+--header 'Authorization: Bearer <access_token>' \
+--header 'Content-Type: application/json' \
+--data '[
+    {
+        "id": "Demo_HIP",
+        "name": "Demo HIP",
+        "type": "HIP",
+        "active": true,
+        "alias": [
+            "Demo_HIP"
+        ]
+    }
+]'
+```
+
 ### Here are the apis exposed by wrapper which an HIP application needs to call:
 - For HIP Initiated Linking
   - add-patients
