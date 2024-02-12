@@ -30,7 +30,7 @@ Here are the APIs which an HIP should expose:
 - For data transfer:
   - health-information
 
-#### To call the apis exposed by wrapper, we can use openApiGenerator which can generate language of your choice and then you can create request bodies and pass on to the generated functions. This Sample HIU application contains Java generated code in `generated` folder and [HIUController.java](sample-hiu/src/main/java/com/nha/abdm/hiu/HIUController.java) demonstrates how to create requests and pass on to generated api functions which in turn will call wrapper api. 
+#### To call the apis exposed by wrapper, we can use openApiGenerator which can generate language of your choice and then you can create request bodies and pass on to the generated functions. This Sample HIU application contains Java generated code in `generated` folder and [HIUController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hiu/src/main/java/nha/abdm/hiu/HIUController.java) demonstrates how to create requests and pass on to generated api functions which in turn will call wrapper api. 
 
 #### [PatientController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to implement and expose `/health-information`
 
@@ -44,7 +44,7 @@ Here are the APIs which an HIP should expose:
 - Run `gradle bootRun`
 
 ### How to test sample HIU's APIs
-Go to [HIUController.java](sample-hiu/src/main/java/com/nha/abdm/hiu/HIUController.java) or create a similar "Controller" file in your preferred language
+Go to [HIUController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hiu/src/main/java/nha/abdm/hiu/HIUController.java) or create a similar "Controller" file in your preferred language
 - consent-init:
   - Make changes to initiateConsent method for consent details or create a similar new method in your controller.
   - By this time, it is assumed that wrapper application is running. Now bring sample HIU application up.
