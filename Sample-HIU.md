@@ -32,7 +32,7 @@ Here are the APIs which an HIP should expose:
 
 #### To call the apis exposed by wrapper, we can use openApiGenerator which can generate language of your choice and then you can create request bodies and pass on to the generated functions. This Sample HIU application contains Java generated code in `generated` folder and [HIUController.java](sample-hiu/src/main/java/com/nha/abdm/hiu/HIUController.java) demonstrates how to create requests and pass on to generated api functions which in turn will call wrapper api. 
 
-#### [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to implement and expose `/health-information`
+#### [PatientController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to implement and expose `/health-information`
 
 ### Steps to generate code of your choice:
 - Provide your language [here](sample-hiu/gradle.build): openApiGenerate function: generatorName.set("`your language`")
