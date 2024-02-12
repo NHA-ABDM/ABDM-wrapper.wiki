@@ -18,7 +18,7 @@ curl --location --request PUT 'https://dev.abdm.gov.in/gateway/v1/bridges/addUpd
 ]'
 ```
 
-### Here are the apis exposed by wrapper which an HIU application needs to call:
+### Here are the APIs exposed by wrapper which an HIU application needs to call:
 - For consent:
   - consent-init
   - consent-status/{requestId}
@@ -26,7 +26,7 @@ curl --location --request PUT 'https://dev.abdm.gov.in/gateway/v1/bridges/addUpd
   - health-information/fetch-records
   - health-information/status/{requestId}
 
-Here are the apis which an HIP should expose:
+Here are the APIs which an HIP should expose:
 - For data transfer:
   - health-information
 
@@ -43,7 +43,7 @@ Here are the apis which an HIP should expose:
 - At terminal, go to sample-hiu `cd sample-hiu`
 - Run `gradle bootRun`
 
-### How to test sample hiu's apis
+### How to test sample HIU's APIs
 Go to [HIUController.java](sample-hiu/src/main/java/com/nha/abdm/hiu/HIUController.java) or create a similar "Controller" file in your preferred language
 - consent-init:
   - Make changes to initiateConsent method for consent details or create a similar new method in your controller.
