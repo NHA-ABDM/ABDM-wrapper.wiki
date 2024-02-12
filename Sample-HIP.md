@@ -32,9 +32,9 @@ curl --location --request PUT 'https://dev.abdm.gov.in/gateway/v1/bridges/addUpd
   - /health-information: HIP should provide fhir bundle.
    
 
-#### To call the apis exposed by wrapper, we can use openApiGenerator which can generate language of your choice and then you can create request bodies and pass on to the generated functions. This Sample HIP application contains Java generated code in `generated` folder and [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to create requests and pass on to generated api functions which in turn will call wrapper api. 
+#### To call the apis exposed by wrapper, we can use openApiGenerator which can generate language of your choice and then you can create request bodies and pass on to the generated functions. This Sample HIP application contains Java generated code in `generated` folder and [PatientController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to create requests and pass on to generated api functions which in turn will call wrapper api. 
 
-#### [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) also demonstrates how to implement and expose:
+#### [PatientController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) also demonstrates how to implement and expose:
 - `/patients/{patientId}`
 - `/health-information` to provide fhir bundle.
 
@@ -48,7 +48,7 @@ curl --location --request PUT 'https://dev.abdm.gov.in/gateway/v1/bridges/addUpd
 - Run `gradle bootRun`
 
 ### How to test sample hip's apis
-Go to [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) or create a similar "Controller" file in your language
+Go to [PatientController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) or create a similar "Controller" file in your language
 - add or update patients:
   - Make changes in upsertPatients method for patient details which you want to add or update in wrapper's database (Create a new method in case of a different language)
   - Bring the sample hip application up: `gradle bootRun`
