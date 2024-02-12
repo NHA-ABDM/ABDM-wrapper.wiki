@@ -39,7 +39,7 @@ curl --location --request PUT 'https://dev.abdm.gov.in/gateway/v1/bridges/addUpd
 - `/health-information` to provide fhir bundle.
 
 ### Steps to generate code of your choice:
-- Provide your language [here](sample-hip/gradle.build): openApiGenerate function: generatorName.set("`your language`")
+- Provide your language [here](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/build.gradle): openApiGenerate function: generatorName.set("`your language`")
 - At terminal, go to sample-hip `cd sample-hip`
 - Run `gradle openApiGenerate`
 
