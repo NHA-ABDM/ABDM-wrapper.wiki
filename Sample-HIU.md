@@ -1,4 +1,4 @@
-This is a sample SpringBoot application which demonstrates how to invoke wrapper apis and which api to expose which wrapper can invoke.
+This is a sample SpringBoot application which demonstrates how to invoke wrapper APIs and which API to expose which wrapper can invoke.
 
 ### You can register your HIU in the same way you register an HIP which is by running the following command:
 ```
