@@ -35,7 +35,7 @@ Here are the APIs which an HIP should expose:
 #### [PatientController.java](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to implement and expose `/health-information`
 
 ### Steps to generate code of your choice:
-- Provide your language [here](sample-hiu/gradle.build): openApiGenerate function: generatorName.set("`your language`")
+- Provide your language [here](https://github.com/NHA-ABDM/ABDM-wrapper/blob/master/sample-hiu/build.gradle): openApiGenerate function: generatorName.set("`your language`")
 - At terminal, go to sample-hiu `cd sample-hiu`
 - Run `gradle openApiGenerate`
 
