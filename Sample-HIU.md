@@ -2,7 +2,7 @@ This is a sample SpringBoot application which demonstrates how to invoke wrapper
 
 ### You can register your HIU in the same way you register an HIP which is by running the following command:
 ```
-curl --location --request PUT 'https://dev.abdm.gov.in/devservice/v1/bridges/addUpdateServices' \
+curl --location --request PUT 'https://dev.abdm.gov.in/gateway/v1/bridges/addUpdateServices' \
 --header 'Authorization: Bearer <access_token>' \
 --header 'Content-Type: application/json' \
 --data '[
