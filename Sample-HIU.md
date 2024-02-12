@@ -47,11 +47,11 @@ Here are the apis which an HIP should expose:
 Go to [HIUController.java](sample-hiu/src/main/java/com/nha/abdm/hiu/HIUController.java) or create a similar "Controller" file in your preferred language
 - consent-init:
   - Make changes to initiateConsent method for consent details or create a similar new method in your controller.
-  - By this time, it is assumed that wrapper application is running. Now bring sample hiu application up.
-  - Open postman and post a request to `http://localhost:8083/v1/test-wrapper/consent-init`
+  - By this time, it is assumed that wrapper application is running. Now bring sample HIU application up.
+  - Open Postman and post a request to `http://localhost:8083/v1/test-wrapper/consent-init`
 Grant this consent using PHR app.
 - consent-status/{requestId}:
-  - Get hold of the request id which you used to send consent init request: `initConsentRequest.setRequestId(requestId);`
+  - Get hold of the request ID which you used to send consent init request: `initConsentRequest.setRequestId(requestId);`
   - Use that requestId in consentStatus method: `consentApi.consentStatusRequestIdGet(requestId)`
   - Restart sample-hiu.
   - Open postman and post a request to `http://localhost:8083/v1/test-wrapper/consent-status`
