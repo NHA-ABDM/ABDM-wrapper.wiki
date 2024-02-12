@@ -18,14 +18,14 @@ curl --location --request PUT 'https://dev.abdm.gov.in/devservice/v1/bridges/add
 ]'
 ```
 
-### Here are the apis exposed by wrapper which an HIP application needs to call:
+### Here are the APIs exposed by wrapper which an HIP application needs to call:
 - For HIP Initiated Linking
   - add-patients
   - link-carecontexts
   - verify-otp
   - link-status/{requestId}
 
-### Here are the apis which an HIP should expose:
+### Here are the APIs which an HIP should expose:
 - For HIP Initiated Linking:
   - getPatient: `/patients/{abhaAddress}`
 - For data transfer:
@@ -34,9 +34,9 @@ curl --location --request PUT 'https://dev.abdm.gov.in/devservice/v1/bridges/add
 
 #### To call the apis exposed by wrapper, we can use openApiGenerator which can generate language of your choice and then you can create request bodies and pass on to the generated functions. This Sample HIP application contains Java generated code in `generated` folder and [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) demonstrates how to create requests and pass on to generated api functions which in turn will call wrapper api. 
 
-#### [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) also demonstrates how to implement and expose `/patients/{patientId}`
-
-#### [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) also demonstrates how to implement and expose `/health-information` to provide fhir bundle.
+#### [PatientController.java](sample-hip/src/main/java/com/nha/abdm/hip/PatientController.java) also demonstrates how to implement and expose:
+- `/patients/{patientId}`
+- `/health-information` to provide fhir bundle.
 
 ### Steps to generate code of your choice:
 - Provide your language [here](sample-hip/gradle.build): openApiGenerate function: generatorName.set("`your language`")
