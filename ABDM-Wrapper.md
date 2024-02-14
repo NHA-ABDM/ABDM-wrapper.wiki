@@ -24,6 +24,7 @@ After creating the ABHA Address, your id should look like "yourAbha@sbx"
 - docker
 - docker-compose
 - jdk 17
+- gradle
 
 ### 4. Register bridge (hostUrl) with ABDM for callbacks.
 1. Get Access Token.
@@ -49,7 +50,7 @@ curl --location --request PATCH 'https://dev.abdm.gov.in/devservice/v1/bridges' 
 
 ## Bring the application up.
 ```
-docker-compose up
+docker-compose up --build
 ```
 
 ## Sample HIP
