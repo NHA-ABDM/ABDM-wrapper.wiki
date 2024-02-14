@@ -6,7 +6,7 @@
 ### Add Patient to Wrapper Database
 Bring the application up by running: 
 ```
-docker-compose up
+docker-compose up --build
 ```
 It would bring mongo container as well. We need to insert a patient record in mongo collection. 
 Enter into mongo container by running 
