@@ -22,3 +22,6 @@ If you want your changes to reflect faster on each run, then instead of docker-c
 docker run --name mongo -p 27017:27017 -d mongodb/mongodb-community-server:latest
 ```
 - And then bring wrapper application up by running `gradle bootRun`
+
+If you want to connect to database and check its contents, you can make use of this tool [MongoDB Compass](https://www.mongodb.com/try/download/compass) 
+
