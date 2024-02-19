@@ -75,4 +75,5 @@ This in turn will call respective wrapper api to start consent workflow.
 - Post consent-init call, you will get a notification on your PHR app.
 - Select the HIP and care contexts for which you want to grant consent.
 - Hit Grant Consent
+
 Upon granting consent, gateway notifies HIU and HIP (wrappers) and both of them save the consent artefact. 
