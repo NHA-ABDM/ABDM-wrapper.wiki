@@ -1,14 +1,12 @@
 This is a lightweight SpringBoot application which mocks ABDM Gateway to provide responses and issue callback urls to Wrapper. This can be handy when actual ABDM Gateway sandbox is down.
 
-### Steps to use this lightweight gateway:
+### Steps to use lightweight gateway:
 
 * If you are running Wrapper then stop the application. Make the following changes to [application.properties](src/main/resources/application.properties):
-    <br> Uncomment this line `gatewayBaseUrl=http://localhost:8090` and comment `gatewayBaseUrl=https://dev.abdm.gov.in/gateway`
-* Bring wrapper up: `docker-compose up --build`
-* Install maven if your system does not have that.
-* Go to gateway directory: `cd gateway`
-* Build the gateway application: `mvn clean install`
-* Bring the application up: `mvn spring-boot:run`
-* Test your worflows
+    <br> Uncomment this line `gatewayBaseUrl=http://gateway:8090` and comment `gatewayBaseUrl=https://dev.abdm.gov.in/gateway`
+* Run `docker-compose -f wrapper-gateway.yaml up --build`
 
-## Note: This application does not persist any of the patient's contexts such as care contexts, etc. Although, it does store in memory so if you restart this application, all of those contexts will be lost.
+### Limitations
+* This application does not persist any of the patient's contexts such as care contexts, etc. Although, it does store in memory so if you restart this application, all of those contexts will be lost.
+* Since there will be no interaction with gateway, user will have to provide `HIP` and `Care Context` details in the request object while initiating consent.
+* This application has been designed to test out happiest paths. It might not throw errors where it is supposed to.
