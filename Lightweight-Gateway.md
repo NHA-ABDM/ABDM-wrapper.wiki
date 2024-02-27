@@ -8,5 +8,5 @@ This is a lightweight SpringBoot application which mocks ABDM Gateway to provide
 
 ### Limitations
 * This application does not persist any of the patient's contexts such as care contexts, etc. Although, it does store in memory so if you restart this application, all of those contexts will be lost.
-* Since there will be no interaction with gateway, user will have to provide `HIP` and `Care Context` details in the request object while initiating consent.
+* Since there will be no interaction with phr, user will have to provide `HIP` and `Care Context` details in the request object while initiating consent.
 * This application has been designed to test out happiest paths. It might not throw errors where it is supposed to.
