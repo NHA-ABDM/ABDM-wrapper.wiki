@@ -74,7 +74,7 @@ curl --location 'localhost:8082/v1/link-status/c0295399-dd27-4172-aff2-2f8e441bc
     ]
 }
 ```
-* return with "bundleContent":"FHIR data"
+* return {"bundleContent":"FHIR data"}
 
 ***
 
