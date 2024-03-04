@@ -1,6 +1,6 @@
 This is a lightweight SpringBoot application which mocks ABDM Gateway to provide responses and issue callback urls to Wrapper. This can be handy when actual ABDM Gateway sandbox is down.
 
-### Steps to use lightweight gateway:
+### Steps to use mock gateway:
 
 * If you are running Wrapper then stop the application. Make the following changes to [application.properties](src/main/resources/application.properties):
     <br> Uncomment this line `gatewayBaseUrl=http://gateway:8090` and comment `gatewayBaseUrl=https://dev.abdm.gov.in/gateway`
