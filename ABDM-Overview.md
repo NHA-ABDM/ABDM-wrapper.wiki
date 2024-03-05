@@ -32,7 +32,22 @@ All roles in ABDM ecosystem are mapped to the client ID and secret which is prov
 
 **4. Consumer Apps**
 * PHR (Personal Health Repository) - to be used by patients to view their details, access healthcare services and manage their health records
-* HIPs if they want to provide option to the user to upload health records or manage them for insights. 
-* HIUs if they want to provide option to the user to fetch health records from ABDM ecosystem on their application
+* HIPs (Healthcare Information Providers) if they want to provide option to the user to upload health records or manage them for insights. 
+* HIUs (Healthcare Information Users) if they want to provide option to the user to fetch health records from ABDM ecosystem on their application
+
+## How does ABDM work in action?
+
+**1. Patient Registration -> This is to ensure the DSC in their application workflow is able to create or verify ABHA.**
+
+![ABHA workflow](https://github.com/NHA-ABDM/ABDM-wrapper/assets/47356911/4abf67be-2b39-4fe8-9991-49f189aa09bd)
+
+**2. Record Linking (HIP) -> The application is supposed to notify ABDM. They share data in FHIR format only if a HIU (patient app or any other application) asks for the data with patients consent. User can also fetch the records from an app of their choice.**
+
+![HIP initiated linking](https://github.com/NHA-ABDM/ABDM-wrapper/assets/47356911/b9e4d5ad-2738-4536-899b-2d48291d804b)
+
+**3. Record Fetch (HIU) -> The application raises a consent on a users behalf, which when approved by the patient on a PHR app , gets the data from the HIP in FHIR format. They are then supposed to show the data to the user for the time duration that the health data is requested**
+
+![Consent Framework](https://github.com/NHA-ABDM/ABDM-wrapper/assets/47356911/48e6e7b9-32f5-4ceb-8f1e-9554fc8942c5)
+
 
 
