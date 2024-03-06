@@ -20,7 +20,7 @@
 <br>
 <br>
 **6. What is the use of mock gateway and how can I test it?**
-<br>The mock gateway can be run using JDK on 8089 port. This will respond to the callback URL, just like ABDM gateway would do. This is built to simplify the integration process. Record fetching will still have to be shown with the ABDM gateway. 
+<br>The mock gateway can be run using JDK on 8090 port. This will respond to the callback URL, just like ABDM gateway would do. This is built to simplify the integration process. Record fetching will still have to be shown with the ABDM gateway. 
 <br>
 <br>
 **7. Can this work on both cloud based systems or on-premise deployments?**
