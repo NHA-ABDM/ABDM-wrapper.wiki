@@ -32,7 +32,7 @@
 <br>
 <br>
 **9. Do we have to upgrade to new APIs everytime ABDM releases a new version?**
-<br>No, the wrapper will take care of it. You will have to just download the latest file and run it on your system
+<br>No, the wrapper will take care of it. You will have to just pull the latest code and run it on your system
 <br>
 <br>
 **10. Where can I find the most updated version of docker?**
