@@ -155,7 +155,7 @@ We need to first add patient's details into wrapper's database. There are differ
    - Launch MongoDB Compass
    - Connect using default settings which is localhost and 27017
    - On GUI, you would see mongosh control on bottom left. You can carry the same steps which are mentioned in Step 1 after mongosh.
-   - Alternatively, you can use graphical interface to create a database, a `patients` collection and a patient entry with the folloing values:
+   - Alternatively, you can use graphical interface to create a database, a `patients` collection and a patient entry with the following values:
       * name
       * gender
       * dateOfBirth
@@ -436,7 +436,12 @@ Follow the steps to link care contexts. The linking can be achieved by two modes
 - The api should return a response object:
   ```
   {
-    "bundleContent": <stringified fhir resource>
+     "healthInformationBundle": [
+        {
+           "careContextReference": "";
+           "bundleContent": "Stringified FHIR bundle";
+        }
+     ]
   }
   ```
 - Base url for this endpoint:
