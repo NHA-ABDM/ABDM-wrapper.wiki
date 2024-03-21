@@ -10,6 +10,9 @@ ABDM Wrapper is created to solve the challenges and issues faced by integrators 
 Wrapper aims to abstract complex workflows and algorithms exposing clean and simple interfaces for integrators.
 Wrapper abstracts implementation of HIP and HIU workflows involved in **Milestone 2** and **Milestone 3**.
 
+A flow diagram of how it works can be found here 
+https://whimsical.com/abdm-connector-PeyF13hFTUoSTZRuopMD7L
+
 ## Architecture
 
 Wrapper is a springboot application packaged with mongodb database.
