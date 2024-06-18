@@ -52,4 +52,6 @@
 <br> Yes, you can. As long as the data in your system, has a unique reference ID for the patient and care context, it should be fine.
 <br>
 <br>
+**14. Is there a video link to how this works?**
+<br> https://drive.google.com/file/d/1Dp1WClDfJzf6vfU_D6SmC1XnNiJwlNwQ/view?usp=drive_link
 
